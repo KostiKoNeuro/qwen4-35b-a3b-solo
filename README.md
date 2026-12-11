@@ -2,6 +2,8 @@
 
 [Играть и скачать результаты (RU)](https://kostikoneuro.github.io/qwen4-35b-a3b-solo/?lang=ru) · [Play the results (EN)](https://kostikoneuro.github.io/qwen4-35b-a3b-solo/?lang=en)
 
+[Смотреть ролик на YouTube](https://youtu.be/b4BSMc5iyU4) · [Watch the video (in Russian)](https://youtu.be/b4BSMc5iyU4)
+
 Qwen4-35B-A3B (открытая модель Alibaba, 35B, 3B активных) в Claude Code через OpenRouter (провайдер Alibaba), максимальный уровень размышлений: пять заданий, по одному промпту, без правок. Все модели канала в одной таблице: https://rating.kostya.app
 
 | # | Тест / Test | Время | Токены | По API OpenRouter |
