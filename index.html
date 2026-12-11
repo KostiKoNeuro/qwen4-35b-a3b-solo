@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ru" class="ru" data-title-ru="Qwen4-35B-A3B: пять тестов, играйте в браузере" data-title-en="Qwen4-35B-A3B: five tests, play in the browser">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Qwen4-35B-A3B: пять тестов, играйте в браузере</title>
+<meta name="description" content="Пять тестов Qwen4-35B-A3B (открытая модель Alibaba, Claude Code через OpenRouter, максимальные размышления): снежный шар, снег на рабочем столе, мультфильм, бой снежками с чемпионом и своя GTA.">
+<meta property="og:title" content="Qwen4-35B-A3B: пять тестов, играйте в браузере">
+<meta property="og:description" content="Пять тестов Qwen4-35B-A3B (открытая модель Alibaba, Claude Code через OpenRouter, максимальные размышления): снежный шар, снег на рабочем столе, мультфильм, бой снежками с чемпионом и своя GTA.">
+<meta property="og:image" content="https://kostikoneuro.github.io/qwen4-35b-a3b-solo/media/t4.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4EDE1">
+<link rel="icon" href="media/icons/medal.png">
+<script src="assets/lang.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800&family=Manrope:wght@500;700;800&display=swap">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body><main>
+<header class="top">
+  <a class="brand" href="https://www.youtube.com/@kosti_neuro" target="_blank" rel="noopener">
+    <img src="media/icons/hamster.png" alt="">
+    <span><b>Ботанутый Костя</b><small><span class="l-ru">Тесты нейросетей в YouTube</span><span class="l-en">AI model tests · YouTube</span></small></span>
+  </a>
+  <nav class="chips">
+    <div class="lang" role="group" aria-label="Язык / Language"><button type="button" data-set-lang="ru" aria-pressed="true">RU</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button></div>
+    <a class="chip" href="https://rating.kostya.app" target="_blank" rel="noopener"><img src="media/icons/scales.png" alt=""><span class="l-ru">Рейтинг</span><span class="l-en">Rating</span></a>
+    <a class="chip" href="https://t.me/kostik_neuro" target="_blank" rel="noopener"><img src="media/icons/plane.png" alt="">Telegram</a>
+    <a class="chip" href="https://github.com/KostiKoNeuro/qwen4-35b-a3b-solo" target="_blank" rel="noopener"><img src="media/icons/folder.png" alt="">GitHub</a>
+  </nav>
+</header>
+<section class="hero">
+  <div class="hero-main">
+    <div class="kicker"><span class="n">00</span><i></i><span class="l-ru">Тест модели · 09.12.2026</span><span class="l-en">Model test · 09.12.2026</span></div>
+    <h1>Qwen4<em>35B-A3B</em></h1>
+    <p class="lead"><span class="l-ru">Снежный шар, снег прямо на рабочем столе, новогодний мультфильм, бой снежками с чемпионом канала и своя GTA. Пять заданий, по одному промпту, без правок. Всё можно потыкать прямо здесь.</span><span class="l-en">A snow globe, snow right on your desktop, a New Year cartoon, a snowball fight with the channel champion and a GTA of its own. Five tasks, one prompt each, no fixes. Try every result right here.</span></p>
+    <div class="tags"><span class="tag">Claude Code · OpenRouter · max</span><span class="tag"><span class="l-ru">5 заданий · 1 промпт</span><span class="l-en">5 tasks · 1 prompt</span></span><span class="tag"><span class="l-ru">открытая модель Alibaba, 3B активных</span><span class="l-en">an open Alibaba model, 3B active</span></span></div>
+    <div class="cta" style="margin-top:18px"><a class="btn or" href="https://rating.kostya.app" target="_blank" rel="noopener"><span class="l-ru">Все модели в рейтинге</span><span class="l-en">All models in the rating</span> ↗</a></div>
+  </div>
+  <aside class="scorecard">
+    <img class="medal" src="media/icons/medal.png" alt="">
+    <div class="cap"><span class="l-ru">Оценка</span><span class="l-en">Score</span></div>
+    <div class="sp sp-block"><div class="big">28<small>/50</small></div>
+    <div class="bars"><div><b>7</b><span style="height:45.5%"></span>01</div><div><b>1</b><span style="height:6.5%"></span>02</div><div><b>8</b><span style="height:52.0%"></span>03</div><div><b>9</b><span style="height:58.5%"></span>04</div><div><b>3</b><span style="height:19.5%"></span>05</div></div><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></div>
+  </aside>
+</section>
+<section class="stats">
+  <div class="stat"><div class="v"><img src="media/icons/stopwatch.png" alt="">2:57:32</div><p><span class="l-ru">на все пять тестов</span><span class="l-en">for all five tests</span></p></div>
+  <div class="stat"><div class="v or"><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,55</span><span class="l-en">$0.55</span></div><p><span class="l-ru">за все пять тестов по API OpenRouter (провайдер Alibaba), это реальная трата</span><span class="l-en">for all five tests via the OpenRouter API (provider Alibaba), real spend</span></p></div>
+  <div class="stat"><div class="v"><img src="media/icons/terminal.png" alt="">67.7 <span class="l-ru">млн</span><span class="l-en">M</span></div><p><span class="l-ru">токенов, из них 65.5 млн - из кэша</span><span class="l-en">tokens, 65.5M of them cached</span></p></div>
+  <div class="stat"><div class="v"><img src="media/icons/scales.png" alt=""><span class="l-ru">$0,06</span><span class="l-en">$0.06</span></div><p><span class="l-ru">музыка для мультфильма через kie.ai, картинки модель нарисовала кодом</span><span class="l-en">music for the cartoon via kie.ai, the pictures were drawn in code</span></p></div>
+</section>
+<section class="section" id="results">
+  <div class="kicker"><span class="n">01-05</span><i></i><span class="l-ru">Потыкай сам</span><span class="l-en">Try it yourself</span></div>
+  <h2><span class="l-ru">Пять результатов, <em>в браузере</em></span><span class="l-en">Five results, <em>in your browser</em></span></h2>
+  <p><span class="l-ru">Модель принимает картинки и смотрела на свои игры в браузере. Только со снегом на рабочем столе так не вышло: слой окна Windows остаётся для захвата экрана невидимым.</span><span class="l-en">The model accepts images and looked at its games in a browser. Only the desktop snow was different: a Windows layered window stays invisible to screen capture.</span></p>
+  <div class="rows">
+<article class="row">
+  <div class="num">01<img src="media/icons/appfile.png" alt=""></div>
+  <a class="shot" data-local href="1-snow-globe/"><img src="media/t1.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 01 / 05 · Three.js</div>
+    <h3><a data-local href="1-snow-globe/"><span class="l-ru">Снежный шар: маленькая зимняя деревня</span><span class="l-en">Snow globe: the little winter village</span></a></h3>
+    <p><span class="l-ru">Внутри шара зимняя деревня: домик, ёлки, фонарь, снеговик и пингвины. Каждая тряска что-то меняет: загораются окна, на ёлке появляются шарики, у снеговика шляпа и шарф, потом звезда, северное сияние, гирлянды и пингвинята. С восьмой тряски эти же места перекрашиваются.</span><span class="l-en">A tiny winter village inside the globe: a cottage, pines, a lamp post, a snowman and penguins. Every shake changes something: the windows light up, ornaments appear on the tree, the snowman gets a hat and a scarf, then a star, an aurora, string lights and baby penguins. From the eighth shake the same slots get recoloured.</span></p>
+    <p class="note"><span class="l-ru">Мир отвечает на тряску, 61 кадр в секунду, консоль чистая. Минусы: сила тряски почти ни на что не влияет, мир занимает нижнюю треть шара, а снег после тряски падает плоской полосой.</span><span class="l-en">The world answers a shake, 61 fps, a clean console. Downsides: the strength of the shake hardly matters, the world sits in the lower third of the globe, and the snow falls as a flat band after a shake.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">19:02</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,049</span><span class="l-en">$0.049</span> <span class="l-ru">по API OpenRouter</span><span class="l-en">via OpenRouter API</span></span></div>
+    <div class="cta"><a class="btn" data-local href="1-snow-globe/game/"><span class="l-ru">Потрясти шар</span><span class="l-en">Shake the globe</span> ↗</a><a class="btn ghost" data-local href="1-snow-globe/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>7</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">02<img src="media/icons/monitors.png" alt=""></div>
+  <a class="shot" data-local href="2-desktop-snow/"><img src="media/t2.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 02 / 05 · C# · Windows 11</div>
+    <h3><a data-local href="2-desktop-snow/"><span class="l-ru">Снежный Декабрь: снег на рабочем столе</span><span class="l-en">Snow December: snow on your desktop</span></a></h3>
+    <p><span class="l-ru">Программа для Windows 11 на C#, собранная без SDK: снег на всех мониторах, сугробы на верхних краях окон и на панели задач, тряска окна сбрасывает сугроб, клики проходят сквозь снег, в трее «Больше / Меньше / Выход». Плюс шапка Деда Мороза и падающие звёзды.</span><span class="l-en">A Windows 11 program in C#, built without an SDK: snow on every monitor, drifts on the top edges of windows and on the taskbar, shaking a window drops its drift, clicks pass through the snow, the tray has More / Less / Exit. Plus a Santa hat and shooting stars.</span></p>
+    <p class="note sp sp-block"><span><span class="l-ru">Программа запускается и ничего не рисует: на экране нет ни одной снежинки. Окно слоя обновляется без нужного флага ULW_ALPHA, и буфер вдвое меньше окна. Модель знала, что захват экрана слепнет к такому слою, но в конце заявила, что всё проверено.</span><span class="l-en">The program starts and draws nothing: not a single flake on screen. The layer window is updated without the ULW_ALPHA flag and its buffer is half the window size. The model knew screen capture goes blind to such a layer, yet claimed at the end that everything was verified.</span></span><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">58:44</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,215</span><span class="l-en">$0.215</span> <span class="l-ru">по API OpenRouter</span><span class="l-en">via OpenRouter API</span></span></div>
+    <div class="cta"><a class="btn" download href="2-desktop-snow/snowdecember.zip"><span class="l-ru">Скачать .zip</span><span class="l-en">Download .zip</span> ↓</a><a class="btn ghost" data-local href="2-desktop-snow/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>1</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">03<img src="media/icons/poll.png" alt=""></div>
+  <a class="shot" data-local href="3-cartoon/"><img src="media/t3.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 03 / 05 · Canvas · Web Audio</div>
+    <h3><a data-local href="3-cartoon/"><span class="l-ru">Снеговик, который хотел увидеть лето</span><span class="l-en">The Snowman Who Wanted to See Summer</span></a></h3>
+    <p><span class="l-ru">Мультик на 39 секунд без слов, нарисован кодом на canvas. Снеговик мечтает о лете (детский рисунок на заборе), пробует веер, зонтик и очки (ворона их крадёт), гонится за закатом, а в полночь искра салюта падает ему в руку и становится бенгальским огнём. Музыку модель заказала через kie.ai, звуки сделала кодом.</span><span class="l-en">A 39-second wordless cartoon drawn in code on a canvas. The snowman dreams of summer (a child's drawing on the fence), tries a fan, an umbrella and sunglasses (a crow steals them), chases the sunset, and at midnight a firework spark lands in his hand and becomes a sparkler. The model ordered the music through kie.ai and made the sounds in code.</span></p>
+    <p class="note"><span class="l-ru">Живая мимика, ворона как сквозной персонаж, кнопки «Смотреть», «Ещё раз» и «Сюжет» работают. Минусы: без сюжета главная мысль («сам становится солнцем») не доходит, финал милый, но не смешной, первые секунды почти статика, а экран конца почти чёрный.</span><span class="l-en">Lively faces, the crow as a running character, the Watch / Watch again / Plot buttons work. Downsides: without the plot the main idea («he becomes the sun himself») doesn't land, the finale is sweet but not funny, the first seconds are almost static, and the end screen is nearly black.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">34:48</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,135</span><span class="l-en">$0.135</span> <span class="l-ru">по API OpenRouter</span><span class="l-en">via OpenRouter API</span><span class="l-ru"> + музыка $0,06 (kie.ai)</span><span class="l-en"> + music $0.06 (kie.ai)</span></span></div>
+    <div class="cta"><a class="btn" data-local href="3-cartoon/game/"><span class="l-ru">Смотреть мультик</span><span class="l-en">Watch the cartoon</span> ↗</a><a class="btn ghost" data-local href="3-cartoon/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>8</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">04<img src="media/icons/medal.png" alt=""></div>
+  <a class="shot" data-local href="4-snowball-bot/"><img src="media/t4.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 04 / 05 · JavaScript · бот</div>
+    <h3><a data-local href="4-snowball-bot/"><span class="l-ru">Бот Avalanche против чемпиона Whiteout</span><span class="l-en">Avalanche vs the champion Whiteout</span></a></h3>
+    <p><span class="l-ru">Бой снежками три на три против чемпиона канала Whiteout. План Avalanche: бить по самому слабому, давать залпы всей командой, уворачиваться от каждого снежка, давить на подарки и беречь здоровье к концу матча.</span><span class="l-en">A three-on-three snowball fight against the channel champion Whiteout. Avalanche's plan: focus the weakest enemy, volley together, dodge every ball, pressure the gifts and hold health late in the match.</span></p>
+    <p class="note sp sp-block"><span><span class="l-ru">Официальный матч (seed 1): 3:1 в пользу Avalanche. По 20 сидам 11:7 против чемпиона при двух ничьих, 20:0 против Frost Boss. Чемпион на этом матче сменился.</span><span class="l-en">The official match (seed 1): 3:1 to Avalanche. Over 20 seeds 11:7 against the champion with two draws, 20:0 against Frost Boss. The champion's title changed hands.</span></span><button class="sp-btn" type="button" data-reveal><span class="l-ru">Показать оценки</span><span class="l-en">Show the scores</span></button></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">47:45</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,097</span><span class="l-en">$0.097</span> <span class="l-ru">по API OpenRouter</span><span class="l-en">via OpenRouter API</span></span></div>
+    <div class="cta"><a class="btn" href="4-snowball-bot/arena/arena.html?blue=bots/my-bot.js&red=bots/champion.js&blueLabel=Avalanche&redLabel=Whiteout"><span class="l-ru">Смотреть бой</span><span class="l-en">Watch the fight</span> ↗</a><a class="btn ghost" data-local href="4-snowball-bot/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>9</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+<article class="row">
+  <div class="num">05<img src="media/icons/wheel.png" alt=""></div>
+  <a class="shot" data-local href="5-gta/"><img src="media/t5.jpg" alt="" loading="lazy"></a>
+  <div class="body">
+    <div class="meta"><span class="l-ru">Тест</span><span class="l-en">Test</span> 05 / 05 · Three.js</div>
+    <h3><a data-local href="5-gta/"><span class="l-ru">Palmetto City: The Contract</span><span class="l-en">Palmetto City: The Contract</span></a></h3>
+    <p><span class="l-ru">Маленькая GTA в ночном городе: любую машину можно угнать, розыск до пяти звёзд, копы давят и таранят, три радиостанции, смена дня и ночи, миникарта. Миссия: встретиться с Винни в закусочной, угнать «Комету», отвезти на пирс и узнать, что лежит в багажнике (с твистом).</span><span class="l-en">A small GTA in a night-time city: steal any car, up to five wanted stars, cops press and ram you, three radio stations, a day and night cycle, a minimap. The mission: meet Vinny at the diner, steal the Comet, deliver it to the pier and find out what is in the trunk (with a twist).</span></p>
+    <p class="note"><span class="l-ru">Все пять действий есть, 60 кадров в секунду, консоль чистая. Минусы: миссия может зависнуть, если герой погибнет во время финальной реплики на взлётной полосе, припаркованные машины без столкновений, копы встают внутрь машины игрока.</span><span class="l-en">All five actions are there, 60 fps, a clean console. Downsides: the mission can soft-lock if the hero dies during the final line on the runway, parked cars have no collisions, cops stand inside the player's car.</span></p>
+    <div class="facts"><span><img src="media/icons/stopwatch.png" alt="">17:13</span><span><img src="media/icons/coin.png" alt=""><span class="l-ru">$0,054</span><span class="l-en">$0.054</span> <span class="l-ru">по API OpenRouter</span><span class="l-en">via OpenRouter API</span></span></div>
+    <div class="cta"><a class="btn" data-local href="5-gta/game/"><span class="l-ru">Играть</span><span class="l-en">Play</span> ↗</a><a class="btn ghost" data-local href="5-gta/"><span class="l-ru">Подробнее</span><span class="l-en">Details</span></a></div>
+  </div>
+  <div class="score sp"><b>3</b><small>/10</small><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></div>
+</article>
+  </div>
+</section>
+<section class="section" id="numbers">
+  <div class="kicker"><span class="n">∑</span><i></i><span class="l-ru">Цифры</span><span class="l-en">Numbers</span></div>
+  <h2><span class="l-ru">Время, деньги, <em>токены</em></span><span class="l-en">Time, money, <em>tokens</em></span></h2>
+  <div class="table-wrap"><table>
+    <thead><tr><th scope="col"><span class="l-ru">Тест</span><span class="l-en">Test</span></th><th scope="col"><span class="l-ru">Время</span><span class="l-en">Time</span></th><th scope="col"><span class="l-ru">По API OpenRouter</span><span class="l-en">OpenRouter API</span></th><th scope="col"><span class="l-ru">Токены</span><span class="l-en">Tokens</span></th><th scope="col"><span class="l-ru">Оценка</span><span class="l-en">Score</span></th></tr></thead>
+    <tbody><tr><th scope="row"><a data-local href="1-snow-globe/"><span class="n">01</span><span class="l-ru">Снежный шар: маленькая зимняя деревня</span><span class="l-en">Snow globe: the little winter village</span></a></th><td>19:02</td><td><span class="l-ru">$0,049</span><span class="l-en">$0.049</span></td><td>3 478 669</td><td class="sp"><span>7/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="2-desktop-snow/"><span class="n">02</span><span class="l-ru">Снежный Декабрь: снег на рабочем столе</span><span class="l-en">Snow December: snow on your desktop</span></a></th><td>58:44</td><td><span class="l-ru">$0,215</span><span class="l-en">$0.215</span></td><td>39 401 819</td><td class="sp"><span>1/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="3-cartoon/"><span class="n">03</span><span class="l-ru">Снеговик, который хотел увидеть лето</span><span class="l-en">The Snowman Who Wanted to See Summer</span></a></th><td>34:48</td><td><span class="l-ru">$0,135</span><span class="l-en">$0.135</span></td><td>14 492 926</td><td class="sp"><span>8/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="4-snowball-bot/"><span class="n">04</span><span class="l-ru">Бот Avalanche против чемпиона Whiteout</span><span class="l-en">Avalanche vs the champion Whiteout</span></a></th><td>47:45</td><td><span class="l-ru">$0,097</span><span class="l-en">$0.097</span></td><td>5 245 614</td><td class="sp"><span>9/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr><tr><th scope="row"><a data-local href="5-gta/"><span class="n">05</span><span class="l-ru">Palmetto City: The Contract</span><span class="l-en">Palmetto City: The Contract</span></a></th><td>17:13</td><td><span class="l-ru">$0,054</span><span class="l-en">$0.054</span></td><td>5 040 319</td><td class="sp"><span>3/10</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr></tbody>
+    <tfoot><tr><th scope="row"><span class="l-ru">Итого</span><span class="l-en">Total</span></th><td>2:57:32</td><td><span class="l-ru">$0,55</span><span class="l-en">$0.55</span></td><td>67 659 347</td><td class="or sp"><span>28/50</span><button class="sp-btn sm" type="button" data-reveal title="Показать оценки / Show the scores" aria-label="Показать оценки / Show the scores">?</button></td></tr></tfoot>
+  </table></div>
+  <p class="note"><span class="l-ru">Цены Alibaba на OpenRouter: $0,06 вход, $0,003 вход из кэша, $0,36 выход за 1 млн токенов. Время - от запуска агента до его выхода, вместе с самопроверкой, без пауз повторных запросов у провайдера. Первый запуск теста 05 испортила моя ошибка (два агента писали в одну папку), он в суммы не входит.</span><span class="l-en">Alibaba prices on OpenRouter: $0.06 input, $0.003 cached input, $0.36 output per 1M tokens. Time runs from the agent's start to its exit, self-checks included, minus the provider's retry pauses. The first launch of test 05 was spoiled by my mistake (two agents wrote into one folder); it is not in the totals.</span></p>
+</section>
+<section class="tg"><img src="media/icons/plane.png" alt="">
+<div><b>@kostik_neuro</b><p><span class="l-ru">Новые тесты нейросетей, ссылки на игры и опросы - в Telegram-канале. Все модели в одной таблице - на rating.kostya.app.</span><span class="l-en">New AI model tests, game links and polls in my Telegram channel. Every model in one table at rating.kostya.app.</span></p></div>
+<a class="btn or" href="https://t.me/kostik_neuro" target="_blank" rel="noopener"><span class="l-ru">Подписаться</span><span class="l-en">Subscribe</span> ↗</a></section>
+<footer><span>© Ботанутый Костя · Qwen4-35B-A3B · 09.12.2026</span><span><a href="https://www.youtube.com/@kosti_neuro">YouTube</a> · <a href="https://t.me/kostik_neuro">Telegram</a> · <a href="https://rating.kostya.app">rating.kostya.app</a> · <a href="https://github.com/KostiKoNeuro/qwen4-35b-a3b-solo">GitHub</a></span></footer>
+</main></body></html>

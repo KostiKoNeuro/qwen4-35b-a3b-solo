@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Snowman Who Wanted to See Summer</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body {
+    width: 100%; height: 100%;
+    background: #060d24;
+    overflow: hidden;
+    font-family: "Comic Sans MS", "Chalkboard SE", "Segoe UI", sans-serif;
+  }
+  #stage {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+  }
+  #wrap {
+    position: relative;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+  }
+  canvas {
+    width: 100%; height: 100%;
+    display: block;
+    border-radius: 10px;
+    box-shadow: 0 0 60px rgba(80,120,255,.25);
+  }
+  .overlay {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    gap: 18px;
+    border-radius: 10px;
+    transition: opacity .5s ease;
+  }
+  .hidden { opacity: 0; pointer-events: none; }
+  #startScreen { background: radial-gradient(ellipse at center, rgba(10,20,55,.55), rgba(4,8,26,.92)); }
+  #endScreen   { background: radial-gradient(ellipse at center, rgba(10,20,55,.35), rgba(4,8,26,.85)); }
+  .btn {
+    font-family: inherit;
+    font-size: clamp(18px, 3.2vh, 30px);
+    font-weight: bold;
+    color: #1b2a52;
+    background: linear-gradient(180deg, #fff8e7, #ffd98e);
+    border: 3px solid #b97f2e;
+    border-radius: 999px;
+    padding: .55em 1.6em;
+    cursor: pointer;
+    box-shadow: 0 6px 0 #9a6624, 0 10px 24px rgba(0,0,0,.45);
+    transition: transform .08s ease, box-shadow .08s ease;
+    user-select: none;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(3px); box-shadow: 0 2px 0 #9a6624, 0 4px 12px rgba(0,0,0,.4); }
+  .btn.small {
+    font-size: clamp(14px, 2.4vh, 22px);
+    padding: .45em 1.2em;
+    background: linear-gradient(180deg, #e8f2ff, #a8c8f0);
+    border-color: #4a6fa5;
+    box-shadow: 0 5px 0 #3a5680, 0 8px 18px rgba(0,0,0,.4);
+    color: #16294d;
+  }
+  #title {
+    color: #ffe9b8;
+    font-size: clamp(20px, 4vh, 40px);
+    text-shadow: 0 0 18px rgba(255,200,80,.55), 0 3px 6px rgba(0,0,0,.6);
+    text-align: center;
+    padding: 0 20px;
+  }
+  #endButtons { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+  #plotPanel {
+    max-width: 78%;
+    background: rgba(8, 16, 44, .92);
+    border: 2px solid #7fa3e0;
+    border-radius: 16px;
+    padding: 20px 28px;
+    color: #eaf2ff;
+    font-size: clamp(15px, 2.6vh, 24px);
+    line-height: 1.5;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0,0,0,.5);
+  }
+  #plotPanel.hidden { display: none; }
+</style>
+</head>
+<body>
+<div id="stage">
+  <div id="wrap">
+    <canvas id="cv" width="1280" height="720"></canvas>
+
+    <div id="startScreen" class="overlay">
+      <div id="title">❄ The Snowman Who Wanted to See Summer ❄</div>
+      <button id="watchBtn" class="btn">▶ Watch</button>
+    </div>
+
+    <div id="endScreen" class="overlay hidden">
+      <div id="endButtons">
+        <button id="againBtn" class="btn">⟲ Watch again</button>
+        <button id="plotBtn" class="btn small">📜 Plot</button>
+      </div>
+      <div id="plotPanel" class="hidden"></div>
+    </div>
+  </div>
+</div>
+<script src="js/audio.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
